@@ -3,7 +3,7 @@
 1. Follow initial setup instructions from https://github.com/intel-aero/meta-intel-aero/wiki/02-Initial-Setup
 1. Install Ubuntu: https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-OS-user-Installation
     - For username use: aero1
-    - For hostname pick a unique name (in lowercase) from the [list of characters from the Office TV show](http://theoffice.wikia.com/wiki/Category:Characters) (find names already in use on the lab computer by executing `ls ~/envs/`).
+    - For hostname pick a unique name (in lowercase) from the [list of characters from the Office TV show](http://theoffice.wikia.com/wiki/Category:Characters) (find names already in use as objects in Vicon Tracker).
 1. After complete Ubuntu installation:
     - Ensure that you are on the correct kernel with `uname -r` (you should see `aero` in the output).
     - Edit `etc/default/grub` and change `GRUB_TIMEOUT=0`. Update with `sudo update-grub` and reboot.
