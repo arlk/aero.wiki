@@ -4,8 +4,6 @@
 
 [Vicon Setup](vicon)
 
-[Lab (Linux) Computer Setup](lab_computer)
-
 # Demos
 
 TODO
