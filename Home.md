@@ -1,10 +1,10 @@
 # Initial Setup
 
-[Installing Ubuntu and ROS](setup.md)
+[Installing Ubuntu and ROS](setup)
 
-[Vicon Setup](vicon.md)
+[Vicon Setup](vicon)
 
-[Lab (Linux) Computer Setup](lab_computer.md)
+[Lab (Linux) Computer Setup](lab_computer)
 
 # Demos
 
