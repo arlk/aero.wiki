@@ -20,39 +20,39 @@
     - Reboot.
 1. Install some good editing tools (_hint_ use VIM).
 1. Ensure that ROS can connect to the lab computer:
-```bash
-rm ~/.ssh/known_hosts
-ssh -oHostKeyAlgorithms='ssh-rsa' dev@lab.local
-ssh-keygen # Leave passphrases blank
-sh-copy-id dev@lab.local
-```
+    ```bash
+    rm ~/.ssh/known_hosts
+    ssh -oHostKeyAlgorithms='ssh-rsa' dev@lab.local
+    ssh-keygen # Leave passphrases blank
+    sh-copy-id dev@lab.local
+    ```
 1. Create a catkin workspace:
-```bash
-source ~/.bashrc
-sudo apt install catkin-tools
-mkdir -p ~/ws/src
-cd ~/ws
-catkin init
-```
+    ```bash
+    source ~/.bashrc
+    sudo apt install catkin-tools
+    mkdir -p ~/ws/src
+    cd ~/ws
+    catkin init
+    ```
 1. Load the ROS packages:
-```bash
-cd ~/ws/src
-git clone https://github.com/arlk/aero.git
-git clone https://github.com/arlk/vicon_stream.git
-git clone https://github.com/USC-ACTLab/libmotioncapture.git
-cd libmotioncapture && git submodule update --init
-cd ~/ws
-catkin build
-```
+    ```bash
+    cd ~/ws/src
+    git clone https://github.com/arlk/aero.git
+    git clone https://github.com/arlk/vicon_stream.git
+    git clone https://github.com/USC-ACTLab/libmotioncapture.git
+    cd libmotioncapture && git submodule update --init
+    cd ~/ws
+    catkin build
+    ```
 1. Add the following lines to the end of your `.bashrc` in your home directory:
-```bash
-export ROS_DISTRO=kinetic
-export ROS_PACKAGE_PATH=/opt/ros/$ROS_DISTRO/share:/opt/ros/$ROS_DISTRO/stacks
-export ROS_IP=$(hostname).local
-export ROS_MASTER_URI=http://$(hostname).local:11311
-source /opt/ros/$ROS_DISTRO/setup.bash
-source $HOME/ws/setup/devel.bash
-```
+    ```bash
+    export ROS_DISTRO=kinetic
+    export ROS_PACKAGE_PATH=/opt/ros/$ROS_DISTRO/share:/opt/ros/$ROS_DISTRO/stacks
+    export ROS_IP=$(hostname).local
+    export ROS_MASTER_URI=http://$(hostname).local:11311
+    source /opt/ros/$ROS_DISTRO/setup.bash
+    source $HOME/ws/setup/devel.bash
+    ```
 1. Using QGroundControl, connect to the vehicle and:
     - Calibrate the radio and sensors.
     - Change parameter EKF2_AID_MASK : fuse position and yaw
