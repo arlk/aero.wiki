@@ -2,6 +2,7 @@
 
 1. Follow initial setup instructions from https://github.com/intel-aero/meta-intel-aero/wiki/02-Initial-Setup
 1. Install Ubuntu: https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-OS-user-Installation
+    - Do not install Ubuntu with a network, skip connecting to a network during installation.
     - For username use: aero1
     - For hostname pick a unique name (in lowercase) from the [list of characters from the Office TV show](http://theoffice.wikia.com/wiki/Category:Characters) (find names already in use as objects in Vicon Tracker).
 1. After complete Ubuntu installation:
