@@ -38,8 +38,7 @@
     ```
 1. Create a catkin workspace:
     ```bash
-    source ~/.bashrc
-    sudo apt install catkin-tools
+    sudo apt install python-catkin-tools
     mkdir -p ~/ws/src
     cd ~/ws
     catkin init
