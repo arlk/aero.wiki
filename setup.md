@@ -31,7 +31,7 @@
 1. Install [ROS](https://github.com/intel-aero/meta-intel-aero/wiki/05-Autonomous-drone-programming-with-ROS).
 1. Ensure that ROS can connect to the lab computer:
     ```bash
-    rm ~/.ssh/known_hosts
+    rm -f ~/.ssh/known_hosts
     ssh -oHostKeyAlgorithms='ssh-rsa' dev@lab.local
     ssh-keygen # Leave passphrases blank
     sh-copy-id dev@lab.local
