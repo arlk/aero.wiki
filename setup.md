@@ -16,19 +16,19 @@
     ```
     - Connect to ViconRouter (Edit connections to enable "Automatically connect to this network when it is available" and "All users may connect to this network")
 1. Update the BIOS:
-```bash
-sudo aero-bios-update
-sudo reboot
-```
+    ```bash
+    sudo aero-bios-update
+    sudo reboot
+    ```
 1. Flash the FPGA:
-```bash
-sudo jam -aprogram /etc/fpga/aero-rtf.jam
-```
-1. Install ROS: https://github.com/intel-aero/meta-intel-aero/wiki/05-Autonomous-drone-programming-with-ROS
+    ```bash
+    sudo jam -aprogram /etc/fpga/aero-rtf.jam
+    ```
 1. Update to the latest AeroFC firmware:
     - Download the latest aerofc firmware from https://github.com/PX4/Firmware/releases/latest to the onboard computer.
     - Flash it using `sudo aerofc-update.sh <aerofc-firmware>.px4`. If there are issues see [this](https://communities.intel.com/thread/129749).
     - Reboot.
+1. Install ROS: https://github.com/intel-aero/meta-intel-aero/wiki/05-Autonomous-drone-programming-with-ROS
 1. Install some good editing tools (_hint_ use VIM).
 1. Ensure that ROS can connect to the lab computer:
     ```bash
