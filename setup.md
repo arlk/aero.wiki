@@ -66,7 +66,7 @@
     - Change parameter EKF2_EV_DELAY : 10ms
     - Change parameter COM_OF_LOSS_T : 0.05s (it will not reflect the changes after you save it, but the parameters have been saved)
     - Change parameter RC_MAP_OFFB_SW : Channel 6 (_recommended_ use Dx8/9)
-    - In Flight Modes: Change mode channel to 6, and enable Flight Mode 1: Manual, Flight Mode 4: Position, and the remaining as unassigned.
+    - In Flight Modes: Change Mode Channel to 6, and enable Flight Mode 1: Manual, Flight Mode 4: Position, and the remaining as unassigned. Assign Channel 5 to the Kill Switch Channel.
     - Reboot the FCU
 
 ## Tests
