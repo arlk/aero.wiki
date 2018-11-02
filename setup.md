@@ -1,6 +1,5 @@
 # How to setup a new Intel drone:
 
-1. Follow initial setup instructions from https://github.com/intel-aero/meta-intel-aero/wiki/02-Initial-Setup
 1. Install Ubuntu: https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-OS-user-Installation
     - Do not install Ubuntu with a network, skip connecting to a network during installation.
     - For username use: aero1
