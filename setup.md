@@ -34,7 +34,7 @@
     rm -f ~/.ssh/known_hosts
     ssh -oHostKeyAlgorithms='ssh-rsa' dev@lab.local
     ssh-keygen # Leave passphrases blank
-    sh-copy-id dev@lab.local
+    ssh-copy-id dev@lab.local
     ```
 1. Create a catkin workspace:
     ```bash
