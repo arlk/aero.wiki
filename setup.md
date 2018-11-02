@@ -38,7 +38,7 @@
     ```
 1. Install dotfiles:
     ```bash
-    git clone -b intel --single-branch https://github.com/arlk/dotfiles.git
+    git clone -b intel --single-branch https://github.com/arlk/dotfiles.git ~/dotfiles
     (cd dotfiles && ./install.sh)
     ```
 1. Logout and login.
