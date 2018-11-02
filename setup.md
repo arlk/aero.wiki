@@ -36,6 +36,12 @@
     ssh-keygen # Leave passphrases blank
     ssh-copy-id dev@lab.local
     ```
+1. Install dotfiles:
+    ```bash
+    git clone -b intel --single-branch https://github.com/arlk/dotfiles.git
+    (cd dotfiles && ./install.sh)
+    ```
+1. Logout and login.
 1. Create a catkin workspace:
     ```bash
     sudo apt install python-catkin-tools
@@ -52,11 +58,6 @@
     cd libmotioncapture && git submodule update --init
     cd ~/ws
     catkin build
-    ```
-1. Install dotfiles:
-    ```bash
-    git clone -b intel --single-branch https://github.com/arlk/dotfiles.git
-    (cd dotfiles && ./install.sh)
     ```
 1. Using QGroundControl, connect to the vehicle and:
     - Calibrate the radio and sensors.
