@@ -1,11 +1,13 @@
 # How to setup a new Intel drone:
 
 1. Install Ubuntu: https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-OS-user-Installation
+    - Follow instructions from the [OS section](https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-OS-user-Installation#os). 
     - Do not install Ubuntu with a network, skip connecting to a network during installation.
     - For username use: aero1
     - For hostname pick a unique name (in lowercase) from the [list of characters from the Office TV show](http://theoffice.wikia.com/wiki/Category:Characters) (find names already in use as objects in Vicon Tracker).
 1. After complete Ubuntu installation:
-    - Ensure that you are on the correct kernel with `uname -r` (you should see `aero` in the output).
+    - Install [aero-system](https://github.com/intel-aero/meta-intel-aero/wiki/90-(References)-OS-user-Installation#intel-aero-repository). Choose the kernel with `aero` in the name from the GRUB menu.
+    - Ensure that you are on the correct kernel with `uname -r`.
     - Edit `etc/default/grub` and change `GRUB_TIMEOUT=0`. Update with `sudo update-grub` and reboot.
     - Disable AP mode with:
     ```bash
@@ -13,6 +15,15 @@
     nmcli c modify hotspot connection.autoconnect no
     ```
     - Connect to ViconRouter (Edit connections to enable "Automatically connect to this network when it is available" and "All users may connect to this network")
+1. Update the BIOS:
+```bash
+sudo aero-bios-update
+sudo reboot
+```
+1. Flash the FPGA:
+```bash
+sudo jam -aprogram /etc/fpga/aero-rtf.jam
+```
 1. Install ROS: https://github.com/intel-aero/meta-intel-aero/wiki/05-Autonomous-drone-programming-with-ROS
 1. Update to the latest AeroFC firmware:
     - Download the latest aerofc firmware from https://github.com/PX4/Firmware/releases/latest to the onboard computer.
