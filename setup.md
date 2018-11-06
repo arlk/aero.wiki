@@ -73,7 +73,7 @@
 
 Run the following commands on two seperate terminals (_hint_ use TMUX) with the appropriate `name_of_object`:
 ```bash
-roslaunch aero aero.launch veh:=name_of_object
+roslaunch aero aero.launch
 rostopic echo /mavros/local_position/pose
 ```
 While someone moves the drone, ensure that the values of X,Y and Z are changing accordingly.
